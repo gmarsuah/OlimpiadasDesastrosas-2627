@@ -30,8 +30,6 @@ public class Karting extends DeportesDeMotor {
         mostrarMarcas(pais1, pais2, "segundos", marca1, marca2);
         mostrarResultado(pais1, pais2, marca1, marca2, "segundos", true);
     }
-    public static void main(String[] args) {
-        Deporte prueba = new Karting();
-        prueba.competir("España", "Japón");
-    }
+
 }
+
