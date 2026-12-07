@@ -1,5 +1,5 @@
 import java.util.Random;
-public class Futbol extends DeporteBalon {
+public class Futbol extends DeporteDeBalon {
     Random random = new Random();
 
     public Futbol(){
