@@ -1,10 +1,9 @@
-import java.util.Random;
-
 public abstract class DeporteDeBalon extends Deporte {
 
     protected Random random = new Random();
 
     //Puntuaciones países
+
     protected int marcador1;
     protected int marcador2;
 
@@ -12,7 +11,7 @@ public abstract class DeporteDeBalon extends Deporte {
         super(nombre);
     }
 
-    protected void reiniciarMarcador(){
+    protected void reiniciarMarcador() {
         marcador1 = 0;
         marcador2 = 0;
     }
