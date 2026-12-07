@@ -8,9 +8,9 @@ public abstract class DeportesDeMotor extends Deporte {
     }
 
     protected double registrarMarca(String pais, int tiempoMinimo, int tiempoMaximo) {
-                                                                    //tiempoMinimo/tiempoMaximo = tiempo mínimo/máximo
-                                                                    // aleatorio (en segundos) que le toma al
-                                                                    // país recibido aleatoreamente completar cada prueba.
+        //tiempoMinimo/tiempoMaximo = tiempo mínimo/máximo
+        // aleatorio (en segundos) que le toma al
+        // país recibido aleatoreamente completar cada prueba.
 
         double marca = Double.parseDouble(String.format(Locale.US, "%.2f", ThreadLocalRandom.current().nextDouble(tiempoMinimo, tiempoMaximo)));
 
