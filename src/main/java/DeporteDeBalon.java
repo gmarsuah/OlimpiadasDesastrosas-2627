@@ -1,12 +1,14 @@
 public abstract class DeporteDeBalon extends Deporte {
 
-    private int marcador1;
-    private int marcador2;
+    protected Random random = new Random();
+
+    //Puntuaciones países
+
+    protected int marcador1;
+    protected int marcador2;
 
     public DeporteDeBalon(String nombre) {
         super(nombre);
-        marcador1 = 0;
-        marcador2 = 0;
     }
 
     protected void reiniciarMarcador() {
@@ -14,30 +16,31 @@ public abstract class DeporteDeBalon extends Deporte {
         marcador2 = 0;
     }
 
-    protected void anotar(int participante, int puntos) {
-        if (participante == 1) {
+    //Participantes: 1-> pais1 | 2-> pais2
+    protected void anotar(int participante, int puntos){
+        if (participante == 1){
             marcador1 += puntos;
-        } else if (participante == 2) {
+        }else {
             marcador2 += puntos;
         }
     }
 
-    protected void mostrarMarcador(String pais1, String pais2) {
-        System.out.println("Marcador: " + pais1 + " " + marcador1 + " - " + marcador2 + " " + pais2);
+    protected void mostrarMarcador(String pais1, String pais2){
+        System.out.println("Marcador: " + pais1 + " " + marcador1 + " - " + pais2 + " " + marcador2);
     }
 
-    protected void mostrarResultado(String pais1, String pais2) {
-        System.out.println("\n----------------------------------------");
+    protected void mostrarResultado(String pais1, String pais2){
+        System.out.println("----------------------------------------");
         System.out.println("RESULTADO FINAL");
-        System.out.println(pais1 + " " + marcador1 + " - " + marcador2 + " " + pais2);
+        System.out.println(pais1 + " " + marcador1 + " - " + pais2 + " " + marcador2);
 
-        if (marcador1 > marcador2) {
-            System.out.println("\n¡" + pais1 + " gana la competición!");
-        } else if (marcador2 > marcador1) {
-            System.out.println("\n¡" + pais2 + " gana la competición!");
-        } else {
-            System.out.println("\n¡Empate!");
+        if(marcador1 > marcador2){
+            System.out.println("¡" + pais1 + " es el Ganador!");
+        }else if (marcador2 > marcador1){
+            System.out.println("¡" + pais2 + " es el Ganador!");
+        }else{
+            System.out.println("¡Empate entre: " + pais1 + " y " + pais2 + "!");
         }
-        System.out.println("========================================");
+        System.out.println("----------------------------------------");
     }
 }
